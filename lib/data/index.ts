@@ -20,3 +20,4 @@ export * from './nonprofits';
 export * from './org';
 export * from './dashboard';
 export * from './profile';
+export * from './nonprofitsList';
